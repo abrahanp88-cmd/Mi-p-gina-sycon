@@ -1,0 +1,147 @@
+:root {
+    --turquesa: #40e0d0;
+    --dorado: #FFD700;
+    --fucsia: #ff00ff;
+    --negro: #000000;
+    --fuente-principal: sans-serif; /* Puedes cambiarla a una fuente de Google Fonts */
+}
+
+body {
+    font-family: var(--fuente-principal);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #fff;
+    color: var(--negro);
+}
+
+/* --- Estilos del Header --- */
+.header {
+    background-color: var(--turquesa);
+    color: var(--dorado);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 2rem;
+    position: relative;
+    height: 80px;
+}
+
+
+.menu-hamburguesa {
+    position: derecha;
+    right: 2rem;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--dorado);
+    cursor: pointer;
+}
+
+.logo-sport-energy {
+    width: 40px;
+    height: 40px;
+    fill: #ffffff;
+    margin-right: 10px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 1.5em;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* --- Estilos de la Sección Principal --- */
+.hero-section {
+    background-color: var(--fucsia);
+    color: var(--negro);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 4rem 2rem;
+    min-height: calc(100vh - 80px - 60px); /* Ajusta a la altura de la pantalla */
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://via.placeholder.com/1500x900/0000FF/FFFFFF?text=ATLETA+1'),
+                      url('https://via.placeholder.com/1500x900/FF0000/FFFFFF?text=ATLETA+2'),
+                      url('https://via.placeholder.com/1500x900/FFFF00/000000?text=ATLETA+3');
+    background-size: 50% auto, 50% auto, 50% auto;
+    background-position: top left, top right, bottom center;
+    background-repeat: no-repeat;
+    opacity: 0.2; /* Nivel de transparencia para que el texto sea legible */
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.hero-text {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin-bottom: 2rem;
+    line-height: 1.5;
+}
+
+.cta-button {
+    background-color: var(--negro);
+    color: var(--fucsia);
+    border: 2px solid var(--fucsia);
+    padding: 1rem 2rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: var(--fucsia);
+    color: var(--negro);
+    border-color: var(--negro);
+}
+
+/* --- Estilos del Footer --- */
+.footer {
+    background-color: var(--turquesa);
+    color: var(--dorado);
+    text-align: center;
+    padding: 1rem;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-icon {
+    font-size: 15rem;
+    color: var(--dorado);
+    transition: transform 0.3s;
+}
+
+.social-icon:hover {
+    transform: scale(1.2);
+}
